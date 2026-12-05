@@ -1,4 +1,4 @@
-/* Ultimate Prophecy Bible Study — site behaviour. No dependencies. */
+/* Malayalam Prophecy Study Bible — site behaviour. No dependencies. */
 (function () {
   "use strict";
   var doc = document, root = doc.documentElement;
